@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Lotto Auto</h1>
+<div id="lotto-status" hx-get="/lotto/status" hx-trigger="load"></div>
+{% endblock %}
